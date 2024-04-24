@@ -1,6 +1,6 @@
 ## What is EnrichRadar ?
 
-## Installation
+## Installation & Quickstart
 
 ## Data vizualisation & manipulation
 
