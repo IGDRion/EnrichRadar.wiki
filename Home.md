@@ -6,6 +6,12 @@ On top of that, our tool also allows users to directly and easily initiate enric
 
 ## Installation & Quickstart
 
+After cloning the repository, dependencies can be istalled with conda, or if you have R already installed the application can be directly launched.
+
+The github repository include a example file for a quickstart of the application.
+
+More information on the installation can be found [here](https://github.com/IGDRion/EnrichRadar/wiki/Installation).
+
 ## Data vizualisation & manipulation
 
 ## Enrichment analyses
