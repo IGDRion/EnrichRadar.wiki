@@ -14,4 +14,12 @@ More information on the installation can be found [here](https://github.com/IGDR
 
 ## Data vizualisation & manipulation
 
+On the sidebar of the application, you can filter your differential expression dataset by deciding on the threshold of log2foldchange and pvalue for the genes. This dynamically changes the display of your dataset. A volcano plot representation is possible.
+
+More information on how to use the application can be found [here](https://github.com/IGDRion/EnrichRadar/wiki/Data-vizualisation-&-manipulation)
+
 ## Enrichment analyses
+
+Two tools are available inside the application to perform enrichment analyses: Gprofiler & GSEA.
+
+More information about those tools can be found [here](https://github.com/IGDRion/EnrichRadar/wiki/Enrichment-analyses)
