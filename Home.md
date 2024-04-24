@@ -1,1 +1,7 @@
-Welcome to the EnrichRadar wiki!
+## What is EnrichRadar ?
+
+## Installation
+
+## Data vizualisation & manipulation
+
+## Enrichment analyses
