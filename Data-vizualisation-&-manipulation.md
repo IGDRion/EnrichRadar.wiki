@@ -17,9 +17,9 @@ Once the file is loaded, the dataframe should now appear on the main page. With 
 
 - `Save current table` button on top of the table allows to save the dataframe with all the filters applied to it (sorting of rows are not saved however).
 
-## Volcano plot / Enrichment analysis
-After loading the file, three buttons appear on the main page:
+## Volcano plot vizualisation
+After loading the file, you can click on the `Volcano Plot` button
 
-- `Volcano Plot` generates a volcano plot. The data points displayed correspond with the filters applied on the side panel, like for the main table. You can see information about each point by hovering your mouse on it. It should update whenever you change your filters on the table.
+- It generates volcano plot. The data points displayed correspond with the filters applied on the side panel, like for the main table. You can see information about each point by hovering your mouse on it. It should update whenever you change your filters on the table.
 
 ![EnrichRadar - volcano plot](https://github.com/IGDRion/EnrichRadar/blob/main/assets/volcano_plot.png)
